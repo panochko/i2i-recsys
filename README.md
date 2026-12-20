@@ -86,7 +86,13 @@
 ## Воспроизведение
 
 ```bash
+brew install python@3.12
+cd ~/Downloads/i2i-recsys
+/opt/homebrew/bin/python3.12 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
+mkdir -p data
+cp ~/Downloads/public_dataset/*.parquet data/
 # положите catalog.parquet, history.parquet, requests.parquet, requests_extra.parquet в data/
 make all      # признаки -> обучение -> ответ
 make readme   # обновить метрики в этом README по reports/metrics.json
