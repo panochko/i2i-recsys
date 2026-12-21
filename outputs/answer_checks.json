@@ -1,0 +1,11 @@
+{
+  "requests_total": 539098,
+  "requests_with_empty_list": 1,
+  "requests_with_lt10": 13,
+  "violation_more_than_k": 0,
+  "violation_duplicates": 0,
+  "violation_anchor_in_answer": 0,
+  "violation_not_active": 0,
+  "violation_other_microcat_or_region": 0,
+  "violation_already_messaged": 0
+}
